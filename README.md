@@ -1,16 +1,129 @@
-## Hi there 👋
+<!-- ===================== HEADER ===================== -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6a11cb,100:2575fc&height=180&section=header&text=Hi%20there,%20I'm%20Truptimayee%20👋&fontSize=36&fontColor=ffffff&animation=fadeIn&fontAlignY=38" alt="header"/>
+</p>
 
-<!--
-**Trupti2022/Trupti2022** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=2575FC&center=true&vCenter=true&width=600&lines=Java+%26+Spring+Boot+Developer;Building+REST+APIs+and+web+apps;Turning+data+into+insights+with+Power+BI;Development+and+everything+in+between+%3A)" alt="Typing SVG" />
+  </a>
+</p>
 
-Here are some ideas to get you started:
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Trupti2022&label=Profile%20views&color=2575fc&style=flat" alt="profile views" />
+  <a href="https://github.com/Trupti2022?tab=followers"><img src="https://img.shields.io/github/followers/Trupti2022?label=Followers&style=flat&color=6a11cb" alt="followers"/></a>
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🙋‍♀️ About Me
+
+- 💼 Working at **Marlabs**
+- 📍 Based in **Germany**
+- ☕ I build backend applications with **Java, Spring Boot and Spring MVC**
+- 📊 I also work with data and dashboards in **Power BI**
+- 🌱 Currently learning: **<!-- ✏️ add what you're learning, e.g. Microservices, Docker -->**
+- 🤝 Open to collaborate on: **<!-- ✏️ add topics -->**
+- ⚡ Fun fact: **<!-- ✏️ add a fun fact -->**
+
+---
+
+## 🛠️ Tech Stack
+
+**Languages**
+
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+
+**Frameworks**
+
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
+![Spring](https://img.shields.io/badge/Spring_MVC-6DB33F?style=for-the-badge&logo=spring&logoColor=white)
+![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&logo=hibernate&logoColor=white)
+
+**Data & BI**
+
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+
+**Tools**
+
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Maven](https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ_IDEA-000000?style=for-the-badge&logo=intellijidea&logoColor=white)
+
+<!-- ✏️ Remove any badge for a tool you don't use, or copy a line and change the name/logo to add one. Logos: https://simpleicons.org -->
+
+---
+
+## 🚀 Featured Projects
+
+| Project | What it is | Tech |
+|---|---|---|
+| [**SpringBootCovid19**](https://github.com/Trupti2022/SpringBootCovid19) | Spring Boot application | Java · Spring Boot |
+| [**CRUD_Operation**](https://github.com/Trupti2022/CRUD_Operation) | CRUD operations in Spring MVC | Java · Spring MVC |
+| [**PowerBI**](https://github.com/Trupti2022/PowerBI) | Project on Power BI | Power BI |
+| [**Trupti**](https://github.com/Trupti2022/Trupti) | <!-- ✏️ one-line description --> | Java |
+| [**Project**](https://github.com/Trupti2022/Project) | <!-- ✏️ one-line description --> | <!-- ✏️ tech --> |
+
+<details>
+<summary>📌 Click to see project cards</summary>
+<br/>
+
+<p align="center">
+  <a href="https://github.com/Trupti2022/SpringBootCovid19"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Trupti2022&repo=SpringBootCovid19&theme=tokyonight&hide_border=true" alt="SpringBootCovid19"/></a>
+  <a href="https://github.com/Trupti2022/CRUD_Operation"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Trupti2022&repo=CRUD_Operation&theme=tokyonight&hide_border=true" alt="CRUD_Operation"/></a>
+</p>
+<p align="center">
+  <a href="https://github.com/Trupti2022/PowerBI"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Trupti2022&repo=PowerBI&theme=tokyonight&hide_border=true" alt="PowerBI"/></a>
+  <a href="https://github.com/Trupti2022/Trupti"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Trupti2022&repo=Trupti&theme=tokyonight&hide_border=true" alt="Trupti"/></a>
+</p>
+</details>
+
+---
+
+## 📊 GitHub Stats
+
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Trupti2022&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats"/>
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Trupti2022&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" alt="Top languages"/>
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Trupti2022&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Trupti2022&theme=tokyo-night&hide_border=true&area=true" alt="Contribution graph" width="100%"/>
+</p>
+
+---
+
+## 🐍 Contribution Snake
+
+<!-- This image is created by the workflow in .github/workflows/snake.yml. It appears after the workflow runs once. -->
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Trupti2022/Trupti2022/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Trupti2022/Trupti2022/output/github-snake.svg" />
+    <img alt="contribution snake" src="https://raw.githubusercontent.com/Trupti2022/Trupti2022/output/github-snake.svg" />
+  </picture>
+</p>
+
+---
+
+## 🤝 Connect With Me
+
+<!-- ✏️ Replace each YOUR_... placeholder with your real link, or delete the badge you don't want. -->
+<p align="center">
+  <a href="https://www.linkedin.com/in/YOUR_LINKEDIN_ID/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="mailto:YOUR_EMAIL@example.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="https://YOUR_PORTFOLIO_URL"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=About.me&logoColor=white" alt="Portfolio"/></a>
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2575fc,100:6a11cb&height=100&section=footer" alt="footer"/>
+</p>
