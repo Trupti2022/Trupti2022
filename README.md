@@ -85,6 +85,33 @@
 
 ---
 
+## 🎓 MBA Thesis
+
+**Vertical Farming Using Hydroponic Techniques: Leveraging AI Capabilities for Growing Exotic Vegetables and Catering to the Local Market in Bengaluru**
+<br/>*Master Thesis · Part-Time MBA 2024–2026 · Darmstadt Business School, Darmstadt University of Applied Sciences*
+
+A feasibility study for an AI-enabled hydroponic vertical farm supplying exotic vegetables (lettuce, kale, basil, arugula, microgreens) to Bengaluru's premium retail, quick-commerce and HoReCa market.
+
+<details>
+<summary>🌱 Click for key highlights</summary>
+<br/>
+
+- 📋 Surveyed **120+ consumers** in Bengaluru: about **65%** already knew of hydroponic vegetables, and about **65%** said AI-driven farming increases their confidence in product quality and safety
+- 🤖 Explores AI and IoT for crop monitoring, nutrient optimisation, yield forecasting and demand prediction
+- 🧩 Covers market analysis, a business model, an implementation plan and a risk assessment
+- 💶 Financial model: break-even in about **11 months**, 5-year ROI of about **252%**, positive NPV of about **₹8.84 crore (≈ €830k)** at a 10% discount rate
+
+<!-- ✏️ If you publish the thesis or a summary (PDF in a repo, LinkedIn post, etc.), uncomment the next line and add the link: -->
+<!-- 📄 [Read the thesis](YOUR_THESIS_LINK) -->
+</details>
+
+![Business Strategy](https://img.shields.io/badge/Business_Strategy-6a11cb?style=flat-square)
+![AgriTech](https://img.shields.io/badge/AgriTech-2ea44f?style=flat-square)
+![AI & IoT](https://img.shields.io/badge/AI_%26_IoT-2575fc?style=flat-square)
+![Financial Modelling](https://img.shields.io/badge/Financial_Modelling-F2C811?style=flat-square)
+
+---
+
 ## 📊 GitHub Stats
 
 <p align="center">
